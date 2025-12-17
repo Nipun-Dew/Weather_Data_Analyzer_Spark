@@ -1,0 +1,38 @@
+# SBT/Scala build output
+/target/
+/project/target/
+/project/project/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# SBT history
+.history
+
+# Scala Worksheet
+*.worksheet.sc
+
+# Other build artifacts
+*.class
+*.cache
+*.lock
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# HDFS temp files
+._*
